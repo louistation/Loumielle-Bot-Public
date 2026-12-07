@@ -5,7 +5,7 @@
 ![Interface](https://img.shields.io/badge/Telegram-AI%20%26%20PDF%20Reports-26A5E4?style=flat-square&logo=telegram&logoColor=white)
 ![Access](https://img.shields.io/badge/Exchange%20API-Read--Only-success?style=flat-square)
 
-An automated Telegram trading analyst for crypto accounts: it synchronises exchange history, audits execution quality, generates PDF reviews, and answers natural-language questions backed by deterministic math.
+An automated trading analyst for crypto accounts via Telegram: it synchronises exchange history, audits execution quality, generates PDF reviews, and answers natural-language questions backed by deterministic math.
 
 Powered by [louistation.xyz](https://louistation.xyz)
 
